@@ -1,0 +1,6 @@
+Line 1: The quick brown fox jumps over the lazy dog.
+Line 2: Java reads this file efficiently using BufferedReader.
+Line 3: Each line is processed one at a time.
+Line 4: This keeps memory usage low for large files.
+Line 5: You can also read in fixed-size byte chunks.
+Line 6: End of sample file.
